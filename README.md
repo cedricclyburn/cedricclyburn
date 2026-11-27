@@ -1,19 +1,24 @@
 ### 👋 Hi there, I'm Cedric!
 
-I'm **Cedric Clyburn**, Senior Developer Advocate at Red Hat and an enthusiastic software developer with a background in **Kubernetes**, **DevOps**, and **container tools**. I'm focused on open source: I contribute to projects like [**Podman**](https://podman.io/) and [**vLLM**](https://github.com/vllm-project/vllm), and I love speaking at conferences such as Devoxx, WeAreDevelopers, and The Linux Foundation.
+I'm Cedric Clyburn, senior developer advocate at Red Hat and an engineer for all things AI and cloud-native, with a background in developer tools, Kubernetes, and AI engineering. I love open source. I work on [Podman](https://podman.io/) and [vLLM](https://github.com/vllm-project/vllm), speak at conferences like Devoxx, WeAreDevelopers, and The Linux Foundation, and organize [Kubernetes Community Days New York](https://kcdnewyork.com/).
 
-I also spend (maybe too much) time creating **video and written content** to help developers learn emerging tech with over **2M+ views** online. I'm based in **New York City** and organize the local [**Kubernetes Community Day**](https://kcdnewyork.com/).
+I spend (maybe too much) time on video and written content, which has 3M+ views. I'm based in New York City.
 
 ### 🔗 My Links
 
-- **X:** [@cedricclyburn](https://x.com/cedricclyburn)
-- **LinkedIn:** [cedricclyburn](https://www.linkedin.com/in/cedricclyburn)
-- **Personal Site:** [cedricclyburn.com](https://www.cedricclyburn.com)
+- Site: [cedricclyburn.com](https://www.cedricclyburn.com)
+- X: [@cedricclyburn](https://x.com/cedricclyburn)
+- LinkedIn: [cedricclyburn](https://www.linkedin.com/in/cedricclyburn)
+- YouTube: [@cedcodes](https://www.youtube.com/@cedcodes)
+- GitHub: [@cedricclyburn](https://github.com/cedricclyburn)
 
-### 🚀 Projects, Activities, and More
+### 🚀 What I've been working on
 
-I've had the honor to work on advocacy projects, labs, and workshops across open-source software. Here are some I'm most proud of:
+Projects, videos, and courses I'm proud of:
 
-- **Kubernetes & OpenShift Labs** — Self-paced labs hosted by Red Hat for hands-on learning. [Check it out](https://www.redhat.com/en/interactive-labs/openshift)
-- **Technical Blogs & Guides** — Technical content and guides on Podman, Tekton, and Buildah. [Read more](https://developers.redhat.com/author/cedric-clyburn)
-- **Whiteboard Explainer Videos** — Open source technologies explained for everyone, using the IBM studio whiteboard. [Watch now](https://www.youtube.com/watch?v=mViFYTwWvcM)
+- [Fast & Efficient LLM Inference with vLLM](https://www.deeplearning.ai/courses/fast-and-efficient-llm-inference-with-vllm): a short DeepLearning.AI course on serving open source LLMs with vLLM
+- [Whiteboard explainer videos](https://www.youtube.com/watch?v=XN3xNJvWXsc): open source tech explained on the IBM studio whiteboard
+- [AI Fundamentals Explained](https://x.com/cedricclyburn/articles): articles on X that explain the fundamentals of AI
+- [Cloud-native RAG on Kubernetes](https://www.youtube.com/watch?v=x3tS2SzpA1c): a KubeCon workshop on building RAG apps on Kubernetes
+- [Technical blogs and guides](https://developers.redhat.com/author/cedric-clyburn): getting started with open source AI, Kubernetes, and more
+- [Red Hat blogs](https://www.redhat.com/en/authors/cedric-clyburn): writing on development, developer experience, and applied AI
