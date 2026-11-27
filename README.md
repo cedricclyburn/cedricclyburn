@@ -1,10 +1,10 @@
-### 👋 Hi there, I'm Cedric!
+### Hi there, I'm Cedric!
 
 I'm Cedric Clyburn, a senior developer advocate and engineer at Red Hat, focused on AI and cloud-native technologies, with a background in developer tools, Kubernetes, and AI engineering. I love open source and work on projects including [Podman](https://podman.io/) and [vLLM](https://github.com/vllm-project/vllm). I also speak at conferences like Devoxx, WeAreDevelopers, and The Linux Foundation, and organize [Kubernetes Community Days New York](https://kcdnewyork.com/).
 
 I spend (maybe too much) time on video and written content to help developers and builders, which has 3M+ views. Based in New York City.
 
-### 🔗 My Links
+### My Links
 
 - Site: [cedricclyburn.com](https://www.cedricclyburn.com)
 - X: [@cedricclyburn](https://x.com/cedricclyburn)
@@ -12,7 +12,7 @@ I spend (maybe too much) time on video and written content to help developers an
 - YouTube: [@cedcodes](https://www.youtube.com/@cedcodes)
 - GitHub: [@cedricclyburn](https://github.com/cedricclyburn)
 
-### 🚀 What I've been working on
+### What I've been working on
 
 Projects, videos, and courses I'm proud of:
 
